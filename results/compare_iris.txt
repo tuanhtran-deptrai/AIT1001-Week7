@@ -1,0 +1,4 @@
+So mau huan luyen: 105
+So mau kiem tra: 45
+k-NN Accuracy: 0.9111 (91.11%)
+MLP Accuracy: 0.9556 (95.56%)
